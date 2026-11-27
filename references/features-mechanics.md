@@ -1,5 +1,7 @@
 # boost — high-leverage features & mechanics
 
+> **See also:** `prioritize` to rank a backlog (`product.md` §2), `retain` for lifecycle and churn (`growth.md` §13), `social` for hooks (`channels.md` §4).
+
 Goal: recommend the **few** features and mechanics that move activation, retention, referral or revenue — each with its cheapest possible build — and the list of things to cut. Fewer, better, faster.
 
 ---
@@ -60,6 +62,7 @@ Telling people → people telling people. Build the whole chain (Hormozi's partn
 - **A named unique mechanism** (checklist or sequence).
 - **One compelling point** instead of four.
 - **Story tests:** A/B test names, covers, subheads on a small audience before committing ($100M "Leads" beat "Promotions" and "Advertising" every time).
+- **Packaging decides whether it gets a chance** (creator-economy lens, `[P]`). The title, thumbnail, subject line, store icon and first screenshot, or landing-page H1 is judged *before* the product. Write ~10 packages for the same thing, show pairs to ~20 people, ship the winner, and keep testing. Guardrail: the package must be true; a click you can't convert is not a customer.
 - **Entertainers hold attention; educators change behavior.** Pick which job the content has.
 - Polarize on purpose: to reach your 20%, be willing to annoy the 80%. Never dilute yourself.
 
@@ -100,7 +103,7 @@ When a feature feels hard, look for the cheap substitute:
 | Partner won't cooperate | Block-page explaining why you can't serve their users, with a phone number to complain |
 | Build all of email | Start by reading *your own* email in the new UI; add each feature when you need it |
 | Expensive vendor (lawyer, PR, designer) | Do it yourself first; get a spec and quote; payment plans |
-| A feature everyone asks for | Test it as a fake door or a manual service first |
+| A feature everyone asks for | If it's more than a day or two of work, test it as a fake door or a manual service first; if it's small, just build it |
 
 Design principle: **the best product decisions are made fast and under duress** — "8pm, the site's down" produces clarity. Give yourself that constraint on purpose (a 12-week deadline; "a plan and not enough time").
 

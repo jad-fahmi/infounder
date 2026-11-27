@@ -1,5 +1,7 @@
 # coach — commit, pivot, focus, fear, and founder psychology
 
+> **See also:** decision hygiene, the weekly rhythm and solo-founder resilience → `founder.md`; `premortem` for failure analysis.
+
 Goal: help the founder make a **clear decision** (commit / iterate on X / pivot to Y / stop) from evidence, not mood — and give them the next 7 days. Be warm and direct. Never push someone to quit prematurely, and never let them hide inside a capped vehicle.
 
 ---
@@ -29,6 +31,8 @@ Ask yourself (infer from context; ask at most two questions):
 | Another shiny idea appears mid-stream | **Burn the boats** on the new one *or* park it in writing — never run both. Parallel ideas produce bad data. |
 | Burned out, no energy, nothing working for a long time | Distinguish exhaustion from evidence. Rest until output normalizes, then decide. "Work until output drops from fatigue, then rest." |
 | They've been fizzling (neither pushing nor quitting) | Name it. Most entrepreneurs don't quit — they fizzle. Pick: re-commit with a 90-day plan, or stop cleanly. |
+| Researching, planning or documenting for weeks; nothing shipped | **Build.** The urge to keep researching is usually avoidance of the exposure of shipping. Pick the smallest slice a real person could use, set a ship date, decide today (`dilemmas.md` #34). Exception: if the product touches the risk gate, keep only the short must-clear list (`risk-gate.md`) and build the rest in parallel. |
+| Knows the problem firsthand, doubts they "validated enough" | Don't re-prove the problem. Build the small version for the peers who live it; their use and their willingness to pay are the test (`dilemmas.md` #32). |
 
 **Pivot mechanics (when it's right):** "Wear a new skin" — change the name, email, website, narrative, even how you describe it to yourself; don't half-pivot. Tell existing customers. Single-minded focus on the new direction. (GovDash pivoted ≥5 times, becoming a real government-procurement expert each time; the fifth took off.) And remember: going deep is mostly a way to find the better idea underneath the first one.
 
@@ -88,6 +92,28 @@ Solo toll underestimated · never take a co-founder to please investors · trial
 
 ## 5b. When the doubt is bigger than a coaching question
 For a commit/pivot/quit call, name the **strongest dissent** before you give your call: who at the table (`council.md`) would argue the other way, and what evidence would make them right. Sequence: your diagnosis → the dissent → your call → what would change your mind. For concrete defaults on common doubts (pivot, second project, quit the job, co-founder, "I feel guilty") see `dilemmas.md` #18, #20, #22, #23, #30.
+
+---
+
+## 5c. The founder range check (the six crafts)
+
+Use when the founder is lopsided ("I'm the ideas/product person", "I hate selling", "I can build but nobody comes") or stuck on a part of the business that isn't building. Provenance: the framing is from a creator reel ("steal one thing from each"); the seats are public-record lenses (`[P]`), the examples approximate. "Ten out of ten" is a framing, not a standard: nobody is strong at all six. The point is to **see which craft is the gap that blocks the current stage**.
+
+| Craft | Lens | The question | Cheapest first move (this week) | Weight |
+|---|---|---|---|---|
+| **Sell** | Jobs: make people care before they understand every feature | Can a stranger say in one sentence why they should care, before any feature list? | Pitch the one-liner to 5 target customers; log whether the first reaction is a question about the *problem* or about a feature | Pre-PMF: heavy |
+| **Create** | Disney: one idea, a whole world around it | Can the idea grow into a name, characters/enemy, rituals and adjacent products people want to live in? | Write a one-page "world": the name, who it's against, the ritual, three things that could exist around the core. Don't build it yet | Mostly after the core works; pre-PMF only name + story |
+| **Engineer** | Dyson: keep building versions until one actually works | How many real, tested versions have you built? (Dyson reportedly went through thousands of prototypes; treat the number as approximate.) | Count your versions; schedule version N+1 with one written hypothesis | Always |
+| **Market** | MrBeast: packaging decides whether anyone gives it a chance | If the product were perfect, would anyone click, open or try it? | Write 10 packages (title + first line/hero) for the same thing, show pairs to ~20 people, ship the winner (`features-mechanics.md` §5) | Pre-PMF: heavy |
+| **Operate** | Bezos: turn what works into something that works a million times | What works once, and what's the *mechanism* that would repeat it without you? | Write the steps you do by hand and mark the one that breaks at 10×. Write it down; don't automate yet | Post-PMF mostly |
+| **Allocate** | Buffett: know where the next dollar (and hour) should go | Which spend/hour earns the most, and which earns nothing? | One-line ledger of last month's money and hours by outcome; cut the bottom item | Small always; heavy once there's revenue |
+
+How to run it:
+1. **Rank yourself honestly**, strongest two and weakest two, and ask: *which weak craft blocks the current stage?* (Pre-PMF it's usually Sell or Market; "I'm the idea guy" is the common version, and ideas are the cheap part.)
+2. **Pre-PMF, don't hire for the gap** (law 6). Cover it by hand with 100 reps, borrow it (a friend for a week, a co-founder *trial*, a one-off contractor), or learn it in public. **Post-PMF**, hire the barrel in that craft (Hormozi's barbell, Rabois's barrels) and keep visibility.
+3. **Pick one craft and one move.** A six-row self-improvement ritual is a way to avoid the one thing you're avoiding.
+4. Strongest dissent: Buffett/Munger (stay inside your circle; a partner strong where you're weak beats a mediocre you). Right once there's traction and a clear gap; wrong as a reason to dodge selling now.
+Concrete default call: `dilemmas.md` #31.
 
 ---
 

@@ -1,5 +1,7 @@
 # plan — review a roadmap, hiring plan, budget, or "should I build/hire/raise X now?"
 
+> **See also:** `hire` (how to delegate or hire: `ops-legal.md` §1), `runway` (`finance.md` §3), `prioritize` (`product.md` §2), `week` (`founder.md`).
+
 Goal: stop premature scaling. Most startups are pre-product-market-fit, but almost all online advice is written for post-PMF companies — "if you apply it pre-PMF you might accelerate your death." Your job is to walk their plan, strike what doesn't belong yet, defend the few things that do, and put the rest in order.
 
 ---
@@ -66,6 +68,7 @@ Go down their list item by item. For each: *Is that your job right now? What fir
 - Don't hire platform specialists, or build for Android+iOS+web+API at once, before you know the product is wanted.
 - Do protect the core path when reliability *is* the product.
 - **Abuse and cost safety is not premature scaling.** Rate limits on every metered endpoint (not only login), plan quotas, bot checks on anonymous forms, provider spend caps and alerts: a day of work that prevents a five-figure bill or an outage. Scalable *architecture* waits; *guardrails on things that cost money per request* don't. → `ai-era.md` §5.
+- **Legal, compliance and safety homework for a regulated product is not premature scaling either.** If the product touches money, health, minors, sensitive data, regulated sectors or physical safety, the bounded must-clear list in `risk-gate.md` goes *ahead* of growth work (and of any hire or ad spend). Keep it a short list with an owner and a date, not a compliance program.
 
 ---
 
@@ -112,6 +115,7 @@ Go down their list item by item. For each: *Is that your job right now? What fir
 | Add Android app | DEFER | No evidence of Android demand; ship web, fake-door the app |
 | Rebuild on microservices | CUT | No users hitting limits |
 | Wire up Stripe | KEEP | Revenue is the validation |
+| One scoped legal consult on the payout feature | KEEP | Risk-gate blocker, not premature: it's the one-way door |
 | … | | |
 
 ## Order of operations
@@ -120,8 +124,8 @@ Go down their list item by item. For each: *Is that your job right now? What fir
 ## Earn-the-right triggers
 We'll hire/spend on <X> when <measurable condition>.
 
-## Next 48 hours
-…
+## Next move
+<BUILD | DE-RISK | SELL | DECIDE | FIX> …
 ```
 
 ## Anti-patterns

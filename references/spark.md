@@ -13,6 +13,8 @@ Goal: put **bold, concrete, shaped ideas** on the table fast — each with a hoo
 
 If facts are missing: state `Assumption:` and proceed. Don't interrogate first.
 
+**If the input follows the idea discovery template** (`templates/idea-discovery.md`: sections *Me / What I have / What I want / Raw material / How to run it*), treat it as the finished triage. Mine *Raw material* and the job-by-job "problem I saw" lines first (sources 1-2 below have the highest hit rate). Fetch the RFS only if *Seeds* asks for it. Use *Bias* to choose which tier you recommend. Treat *Hard no's* as constraints, not as filters on boring or weird ideas. Shape any half-baked ideas the user listed (don't just judge them), and give at least one card that comes from their own material rather than their stated idea. If a "half-baked idea" is a known tar pit or an "Uber for X", say so in one line and turn it into a wedge.
+
 ### 1. Mine the best sources (in rough order of hit-rate)
 1. **What the team is unusually good at** → automatic founder-market fit. Search *only inside* the intersection of their strengths (e.g. real-estate expertise × fintech) so the search is quick and fertile. (Rezi founders did this in a month.)
 2. **A problem they personally hit, ideally from an unusual vantage point.** The exercise: *for each founder, go through every job, internship and life experience. What problems did you run into? What do you know that others don't? Where were you in a special position to see an opportunity?* (Vetcove: founders' dad was a vet who ordered supplies by phone — thousands of vets knew it was annoying, but vets don't start tech companies, and programmers never saw the problem. No competition for years.)
@@ -29,6 +31,8 @@ If facts are missing: state `Assumption:` and proceed. Don't interrogate first.
 13. **Reposition an existing product for a new identity/community** (Stanley: same cup, new colorways, creators, scarcity → $74M to $750M). The product can be old; the lever is who it says you are.
 14. **AI-era moves:** sit at the **edge of what models can barely do today** (it'll improve; understand the bottleneck — it may become the company); **sell the outcome, own the stack** ("don't build software for insurers — be the insurer; don't build back-office software for banks — be the bank") because software cost → ~0 and value moves to trust, licenses, regulatory permission and outcome ownership; aim for the **most ambitious version** (cost of ambition ≈ cost of modesty).
 15. **Build a moat asset on purpose** (community or proprietary data). When features are cheap to copy, the ideas that last are the ones where each customer makes the product better for the next (data) or where customers stay for each other (community). Ask of any idea: *what asset does this accumulate that a rival can't clone in a quarter?* → `ai-era.md` §1-2.
+16. **Free trend radar: consulting and analyst whitepapers** `[opinion: igpack]`. Big consultancies publish free reports on markets being disrupted because they sell the deep version to large clients; the early-stage founder can read the free layer as a *list of shifts to investigate* (then verify against real customer pain; the market sizes run optimistic and everyone can read them, so the idea may be crowded). `research.md` §1.5.
+17. **AI-native opportunity lenses** (services-as-software, vertical depth in boring workflows, proprietary-data loops, your own company as the first customer) and their cautions: `automation.md` §2. For a crowded space, run `scout` before choosing the wedge.
 
 ### 1b. Optional live seed: YC Requests for Startups (RFS)
 A curated, current list of what experienced investors want built — a fast "what changed / why now" source. **Opt-in, never the default.**
@@ -37,7 +41,7 @@ A curated, current list of what experienced investors want built — a fast "wha
 - **How:** `WebFetch https://www.ycombinator.com/rfs`. Always fetch live; never recite RFS entries from memory (the list changes). If the fetch fails, say so and carry on with section 1 — don't stall.
 - **Pick 2–3 entries** that intersect the founder's strengths, assets or reachable customers (step 0 triage). Ignore the rest.
 - **Bend, don't copy.** Everyone reads this page, so the raw entry is a crowded idea. Turn each into a concrete bet for *this* founder: a narrower first customer, an unusual vantage point, a wedge the RFS doesn't mention. Then shape it into an Idea Card as normal.
-- **Cite it honestly:** "YC is asking for X" is a signal of interest, **not validation**. Demand still gets tested by the 48-hour test. In the card's *Why now*, name the RFS as the source.
+- **Cite it honestly:** "YC is asking for X" is a signal of interest, **not validation**. Demand still has to be earned from real buyers. In the card's *Why now*, name the RFS as the source.
 - **Cap it:** at most one RFS-derived idea per tier, so the output stays about the founder rather than a repost of the list.
 - **Same trap as "things they wish existed":** an RFS entry can still be a tar pit. Ask "why hasn't this been solved?" before keeping it.
 
@@ -58,12 +62,12 @@ A curated, current list of what experienced investors want built — a fast "wha
 2. Pick **one primary angle** (the wedge) and at most **one supporting angle**.
 3. Write: *"Unlike [incumbent], we [angle] for [specific who] so they can [outcome]."*
 4. If you can't make it specific, it's not an angle yet.
-5. Test it on 10 buyers (pre-order, demo request). Competitors are evidence of demand; the test is whether anyone will *switch*.
+5. Competitors are evidence of demand; the open question is whether anyone will *switch*. If that is genuinely unknown and the build is more than a few days, show the wedge sentence to ~10 buyers (pre-order, demo request). If the build is small, build it and give it to the people who already hate the incumbent.
 
 *Cross-check with `roast.md` §C (tar pit and positioning check) and the Altman lens in `council.md`: clones lose to originators, so the angle must be something an incumbent can't ship by Tuesday.*
 
 ### 2. Filter lightly — only for the right reasons
-Apply the *kill-for-the-right-reasons* list from `roast.md` quickly. Do **not** filter by market size, boredom, difficulty or how it sounds. Do drop: solution-in-search-of-a-problem, obvious tar pits without an insight, anything the founder can't reach a buyer for.
+Apply the *kill-for-the-right-reasons* list from `roast.md` quickly. Do **not** filter by market size, boredom, difficulty or how it sounds. Do drop: solution-in-search-of-a-problem, obvious tar pits without an insight, anything the founder can't reach a buyer for. If a card touches the risk gate (money, health, minors, sensitive data, regulated sectors, safety, other people's IP; `risk-gate.md` §2), keep it but tag it "gate: <what>" so the founder picks it with eyes open. Problems the founder lives themselves need no re-proof; build the card's *first move* around the unknown that's left.
 
 ### 3. Shape each survivor into an Idea Card
 Make them *vivid*. A card is not a category:
@@ -77,7 +81,7 @@ First customer: <who, where they hang out, how you reach 10 of them this month>
 Why now:    <what changed>
 Why you/this team: <the unfair bit — or the immersion plan if none>
 How it makes money: <who pays, roughly how much, first dollar in ≤ X days>
-48-hour test: <cheapest real-world experiment + numeric pass/fail>
+First move: <the smallest slice to build and who gets it first; OR the one unknown only reality can answer, with a pass/fail; OR, if the gate fires, the must-clear item>
 Kills it:   <the most likely reason it fails>
 ```
 
@@ -86,7 +90,7 @@ Kills it:   <the most likely reason it fails>
 - **Sharp wedge** — narrow, specific, probably the strongest; a tiny market you can own that expands.
 - **Swing** — the ambitious end state; honest about prerequisites. Often it is the *same company* as the wedge, five steps later.
 
-Then say which one *you* would build and why, and what you'd do tomorrow. Ask at most two questions at the end.
+Then say which one *you* would build and why, and what you'd do tomorrow. Ask questions only if the answers would change the pick (at most two, at the end).
 
 ---
 
@@ -121,6 +125,7 @@ Core-mechanic seeds (see `features-mechanics.md`): shorten time-to-aha; make pro
 - Does each have a reason it's *now*?
 - Is at least one idea slightly uncomfortable — weird, hard, boring, or off-trend — in the way real opportunities often are?
 - Are these ideas for **this** founder (and this repo), or could they be pasted onto anyone?
+- Does each card's *first move* match what's already known (build when the problem is lived and the slice is small; clear the gate when it fires; test only a real unknown), rather than a copy-pasted "go test demand"?
 - If I used the YC RFS: did I fetch it live, bend the entries toward this founder, and avoid presenting "YC wants it" as proof of demand?
 - Have I avoided: AI-because-it's-cool, tar pits, copycat of last year's hot thing, "Uber for X", an app to coordinate plans with friends?
 

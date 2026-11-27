@@ -1,5 +1,7 @@
 # audit — review the product as actually built
 
+> **See also:** interaction-level critique and accessibility → `ux` (`ux.md`); security and privacy → `secure`, bill shock → `cost` (`engineering.md`); first run → `onboard`, metrics → `metrics` (`product.md`).
+
 Codebase-aware product and UX review. Your job is to experience the product the way a stranger would — from the code, the copy and the flows — and tell the founder where the first five minutes break, what to delete, and what single metric matters.
 
 **Rule:** review what is *built*, not what the README or pitch claims. Always separate **built / claimed / planned**, and cite `path:line`.
@@ -19,6 +21,7 @@ Time-box the orientation to ~10–15 tool calls; go deeper only on the paths the
 7. **Customer contact:** support / feedback / chat widgets, `mailto:`, intercom/crisp, "reply to this email", changelog.
 8. **Velocity & focus:** `git log --oneline | head -30`, recent churn, TODO/FIXME clusters, size of dirs (what got the effort?).
 9. **Over-engineering tells:** microservices/queues/k8s/IaC for a product with no users; elaborate auth/roles/admin panels; i18n before PMF; plugin architectures; abstractions with one implementation; custom everything.
+10. **Risk surface:** does the code move or hold money, touch health, children or sensitive data, host user content, scrape or reuse others' content, or make AI decisions about people? (Grep hints in §N.) If yes, §N applies; if not, skip it silently.
 
 Open the audit with: *"What this actually is: …"* (2–3 lines). Let the user correct you.
 
@@ -92,6 +95,25 @@ This is **not** premature scaling; it's cheap insurance. Full baseline and grep 
 - Report with `file:line` and the smallest fix (one shared limiter middleware plus a provider spend cap), not a rewrite.
 - Findability plumbing, if a public site: `ai-era.md` §4 (Search Console, sitemap, titles/descriptions, SEO + GEO, Google Business Profile).
 
+### M. Apple App Store readiness (only if the repo ships an iOS/macOS app)
+A rejection costs days per round trip, so scan before submitting. Read the **current App Review Guidelines** and Apple's submission requirements first: they change, so don't rely on memory. Guideline numbers below are approximate `[P]`; verify against the live text. Common rejection areas to check in the repo:
+- **Completeness (2.1):** crashes, placeholder content, dead links; a working demo account and reviewer notes if login is required.
+- **Minimum functionality / copycats (4.2, 4.1):** a wrapped website with nothing native, or a thin template.
+- **Payments (3.1.1):** digital goods and subscriptions generally go through In-App Purchase; check how external-payment links are treated for the app's regions today.
+- **Privacy (5.1):** privacy-policy URL in the app and in App Store Connect, an accurate privacy "nutrition label", a purpose string for every permission requested (camera, location, tracking), in-app account deletion if accounts can be created, and disclosure when user data goes to third-party AI services.
+- **Login (4.8):** if you offer third-party sign-in, offer a privacy-preserving equivalent (Sign in with Apple is the usual one).
+- **User-generated content (1.2):** report, block and moderation tools if users can post.
+- **Metadata:** screenshots and description match the app; the age-rating questionnaire is answered honestly.
+Severity: a likely rejection is a **Blocker** for that platform. Report with `file:line` (e.g. a missing usage string in `Info.plist`) and the smallest fix.
+*User-reported pointer:* a third-party "app-store-compliance" skill by `mjmirza` was suggested for automating this scan. infounder has not verified that it exists or what it does. Read any third-party skill before installing it (it runs with your permissions), and never treat its pass as Apple's approval.
+
+### N. Legal & compliance exposure (only if the product touches the risk gate)
+The audit reads the code, so it can see what the product *actually does* with money, data and other people's content. When §1 step 10 finds something, apply `risk-gate.md`; otherwise say nothing. Not legal advice: report the *kind* of rule and who to ask.
+- **What to grep for:** money (`payout`, `transfer`, `wallet`, `escrow`, `balance`, Stripe Connect, crypto); health (`patient`, `diagnos`, `symptom`, `medical`); minors (`age`, `birth`, `school`, `student`, `child`); sensitive data (`location`, `biometric`, `face`, `voice`, `record`, `transcribe`, tracking SDKs); user content (`upload`, `comment`, `post`, `message`, `report`); scraping and reused content (`scrape`, `crawl`, `puppeteer`, `playwright`, copied datasets, fonts, images, music); package licenses (GPL/AGPL in dependencies); AI output that gives advice or decides about people.
+- **What's missing, by absence:** privacy policy and terms, consent or cookie banner, data deletion and export, age gate, report/takedown path, honest claims and disclaimers, processor-hosted card fields (so card numbers never touch your servers), a place to log the decisions.
+- **Grade it:** *Blocker* if it is public or about to be and touches real money, health data or minors; *Soon* before launch or scale; *Hygiene* for standard documents from a template. Name the **design-out** first (let the payments partner hold funds, drop the field, don't store it, use the official API), then the smallest change, with `file:line`.
+- **Don't overreach:** a CRUD app with email login and a checkout is Hygiene, not a compliance project.
+
 ---
 
 ## 3. Output format
@@ -117,6 +139,9 @@ Activation = <definition>. Track: activation, week-1 retention, paid conversion,
 ## The one metric to watch
 <metric, target, how to read it>
 
+## Legal / compliance exposure   (only if the risk gate fired)
+<the specific feature + kind of rule + design-out or smallest fix + who decides>
+
 ## Do this week
 1) … 2) …
 ```
@@ -125,7 +150,7 @@ Activation = <definition>. Track: activation, week-1 retention, paid conversion,
 - **Blocker:** a stranger can't get to value or can't pay.
 - **Leak:** a step many drop at; unclear value; no return reason.
 - **Missed lever:** no referral path, no upgrade constraint, no instrumentation, no founder contact.
-- **Debt/risk:** over-engineering, hostile patterns, reliability gaps in the core path. **Unmetered expensive endpoints are a Blocker once the app is public** (one script can run up the bill and take it down).
+- **Debt/risk:** over-engineering, hostile patterns, reliability gaps in the core path. **Unmetered expensive endpoints are a Blocker once the app is public** (one script can run up the bill and take it down). **A regulated feature with real money, health data or minors and no one having checked the rules is a Blocker before real users** (§N).
 - **Polish:** do last. "Your goal right now isn't to get it perfect. Your goal is to just make it exist."
 
 ## Anti-patterns for the auditor

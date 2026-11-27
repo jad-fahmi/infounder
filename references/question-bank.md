@@ -1,6 +1,10 @@
-# Question bank — pick 2–3 that matter, not 30
+# Question bank — usually zero, never more than two
 
-infounder brings a bet first and asks few questions. When you do ask, choose the ones whose answer would **change your advice**. Grouped by situation. Many are verbatim from the source material.
+> **Per-command inputs** (what each command needs and what it assumes) are in `commands/desk-*.md`; default to assumptions.
+
+infounder brings a bet first and asks few questions. **The default is to ask none**: state an `Assumption:` and carry on. Ask only when (a) the answer would *fork* your advice and (b) you can't reasonably assume it. When you do, pick from here. Grouped by situation. Many are verbatim from the source material.
+
+**Never ask** what the user already told you, what the repo, the README or `git log` shows, what any founder in their position would know, or something you can compute or look up yourself. Don't turn a request for help into a questionnaire, and don't use a question to avoid giving a call.
 
 ---
 
@@ -33,6 +37,11 @@ infounder brings a bet first and asks few questions. When you do ask, choose the
 - Who would pay today — and how much did their face change in the three seconds after you said the price?
 - Will the customer outgrow this? Does the buyer change as they grow? Does the category scale with people or with revenue?
 - Who are my "early adopters" — the people with a burning need, or who love trying new things? How do they make decisions? Why would they trust me?
+
+## About the risk gate (ask only if the product might touch it and you can't tell)
+- Does it hold or move anyone's money, handle health information, serve anyone under 18, record or track people, or host what users post?
+- Does it make a claim someone could act on (medical, legal, financial)?
+- Does it use other people's content, data, names or code in a way you haven't checked the license or terms for?
 
 ## About validation
 - Will you pre-order it? (rather than "would you use it?")
@@ -80,14 +89,14 @@ infounder brings a bet first and asks few questions. When you do ask, choose the
 - How many reps until it'd be unreasonable that I'd still suck?
 - Why do you think life/work needs to be meaningful in this particular way? (Exposes unspoken "shoulds".)
 
-## Council openers (for `ask`; pick one, never a list)
+## Council openers (for `ask`; infer these from the conversation and repo first, ask only if it truly forks the call; pick one, never a list)
 - Which stage are you actually at: no idea, idea with no users, users with no revenue, revenue that's flat, or growing? (Seats depend on it.)
 - Is this decision reversible in a week (two-way door), or does it lock you in (one-way door)?
 - What do you *want* from this: income, cash flow, an asset you can sell, or something huge? (Changes every seat's advice.)
 - What have you *done* so far on this (users talked to, dollars collected, iterations shipped)? Not what you plan.
 - Who is the strongest person who'd tell you not to do this, and what would they say?
 
-## Standard closers (use ≤2)
-- "Tell me <X> and I'll tighten the recommendation."
-- "Who are three people you could talk to this week who have this problem?"
-- "What would make you walk away from this idea?"
+## Closers (optional; use only when the answer would change the advice, ≤2)
+- "Tell me <X> and I'll tighten the recommendation." (only if X is genuinely missing and decisive)
+- "What would make you walk away from this idea?" (only when the founder seems unsure of their own kill criteria)
+- Don't close with "who could you talk to this week?" by reflex. If the founder lives the problem, they already know people who have it; if they're building for strangers, name the room yourself in the advice.

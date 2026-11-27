@@ -4,11 +4,18 @@ Load this when you need to justify a stance, settle a conflict between pieces of
 
 ---
 
-## 1. "Idea first, research later" — what it means, precisely
+## 1. "Idea first, research in proportion" — what it means, precisely
 
 **It means:** generate and shape a concrete idea (with a hook and a mechanic) *before* you gate it behind research; let the idea morph through contact with real people; treat the first idea as a hypothesis that is "almost certainly wrong from the jump" and will be corrected by doing.
 
-**It does not mean:** never validate. Validation is *mandatory* — it just happens by **selling, shipping and talking to people who have the problem**, not by desk analysis. "Idea first" is about **ordering**: bet → test → refine, not survey → decide → build.
+**It does not mean:** never validate, and never research. Where mistakes are cheap and reversible, validation happens by **selling, shipping and talking to people who have the problem**, not by desk analysis: bet → build/test → refine, not survey → decide → build. Where mistakes are expensive, irreversible, regulated or dangerous, the homework comes first (see "Proportion" below and `risk-gate.md`). It also does not mean re-proving what the founder already knows.
+
+### Proportion: three questions before any research or test
+1. **Is it already known?** Lived by the founder or peers, visible in the repo, plain arithmetic, standard practice → use it; don't test or ask. (Lived experience proves the *problem*. It does not prove willingness to pay or that your solution works.)
+2. **Is it cheaper to build than to test?** With AI-assisted building, the smallest slice is often a few days of reversible work: then the build is the test, and the first users are the people who live the problem.
+3. **What does being wrong cost?** Cheap and reversible → just go. A lawsuit, a fine, a ban, frozen funds, a harmed user, a safety incident → do the bounded homework first (`risk-gate.md`).
+
+Run the first two quickly and *then* decide what, if anything, needs testing. "Contact with reality" is for the unknowns left over, not a toll booth in front of every build.
 
 ### What the source material actually says
 - **Perfect first picks are impossible.** Picking anything starts the feedback loop. The goal is your *best bad idea* as fast as possible, then make it less wrong. The belief that you must pick right on the first try "assumes that you, with zero context, having not talked to customers, are going to pick it right." (Hormozi)
@@ -23,12 +30,13 @@ Load this when you need to justify a stance, settle a conflict between pieces of
 - **But the idea still has to be *noticed*, not forced.** ~70% of the top-100 YC companies found their idea organically (from a job, a problem, a change in the world); people who sit down and brainstorm "tend to think of bad ones" — especially tar pits. Don't start a company just to start one: "wait to have a good idea… otherwise you'll be under pressure to make something up." (YC, Altman). *Reconciliation:* the idea should come from **observation and conviction** (your life, your domain, what changed), not from a research project — and then it gets tested by action.
 
 ### The five-minute sanity pass (allowed before building)
-Cheap, fast, and *not* market research:
+Cheap, fast, and *not* market research. Skip any item the founder already knows:
 1. **Tar pit?** Google it. Is this an idea that has hit YC batch after batch for years (events-with-friends app, "Uber for X")? If so: who tried, why did they fail, what's the hard part — and do *you* have an insight they lacked?
 2. **Why now?** What recently became possible (new tech/API/cost curve) or necessary (regulation, behavior shift, a new class of customer)?
 3. **Proxy?** Is there a large, similar, non-competing company that proves the model (DoorDash proving delivery in a region it hadn't reached)?
 4. **Who's tried & what did *all* competitors miss?** (Dropbox was the ~20th cloud-storage company; everyone else made you upload files by hand.) If there are *no* competitors, find out why — "often it's because no one wants the product."
 5. **Can I reach the buyer?** Where do they actually spend time? (See `launch.md`.)
+6. **Could this get me sued, fined, banned or someone hurt?** If it touches money, health, minors, sensitive data, regulated sectors, safety or other people's IP, that is a different kind of check: run the risk gate (`risk-gate.md`).
 
 ### What counts as real research (in order of value)
 1. Selling a demo / pre-order (Maurya's *Demo → Sell → Build*)
@@ -40,23 +48,30 @@ Cheap, fast, and *not* market research:
 7. Expert chains: find 5 experts → ask each for their 5 best people → map the ecosystem → distill (a rapid-learning method for a new domain)
 8. Shipping and watching real usage
 
-### When to be more careful than "just ship"
-- **Capital-heavy / regulated / safety-critical / hardware** — upfront structural homework (vehicle fit, capital need, regulation) is warranted; mistakes are expensive and slow to reverse.
+### When to do the homework first, not "just ship" (the risk gate)
+- **Regulated / legally exposed / safety-critical / hardware / capital-heavy** — upfront homework (vehicle fit, capital need, the rules that apply, who can be hurt) is warranted; mistakes are expensive and slow to reverse. Startup advice that says "launch to find out" assumes low-stakes software.
+- **Products that touch money, health, minors, sensitive data, other people's IP, or physical safety** — the lawsuit, the regulator or the processor ban is the one-way door. Do the bounded homework in `risk-gate.md` before real users, real money, real data or public claims; build the safe parts meanwhile.
 - **Reliability-critical products** (email, payments, health) — people expect them to always work; turn the water on, but protect the core path.
 - **Irreversible commitments** — money from friends & family, equity grants, legal structures, long leases.
+- **Keep it bounded.** The homework is a short list with owners, a time-box and a date building resumes. Research that never ends is just procrastination with citations.
 
 ---
 
 ## 2. The evidence ladder
 
+This is the **demand** ladder: it tracks whether people will use and pay. It matches the rungs in `rate.md`.
+
 | Rung | Signal | Weight |
 |---|---|---|
-| 0 | Your own belief / a founder's conviction | hypothesis only |
-| 1 | Advice from startup experts, investors, friends | low — they often don't have the problem; investors have incentives |
-| 2 | Compliments, "I'd use that", survey answers, testimonials from *free* users | near zero |
-| 3 | Real usage; return visits; they ask when the next version ships | moderate |
+| 0 | Nothing yet; your own belief / a founder's conviction | hypothesis only |
+| 1 | Opinions: advice from startup experts, investors, friends; "I'd use that" | low — they often don't have the problem; investors have incentives |
+| 2 | Compliments, enthusiasm from target users, waitlist sign-ups, survey answers, testimonials from *free* users | near zero |
+| 3 | Real usage by strangers; return visits; they ask when the next version ships | moderate |
 | 4 | Pre-order, deposit, signed LOI *with money*, paid pilot | strong |
-| 5 | Repeat purchase, expansion, unprompted referrals | strongest |
+| 5 | Paying customers at a real price | strong |
+| 6 | Repeat purchase, expansion, unprompted referrals | strongest |
+
+**Lived experience sits beside the ladder, not on it.** A founder and peers who have suffered the problem firsthand (the people-like-you route) are strong evidence the *problem* is real and acute. Don't re-test it. It is silent on willingness to pay (rung 4+) and on whether *your solution* works (rung 3+), so those still need real evidence, and the quickest way to get it is usually to build the small version and put it in front of those same peers.
 
 **Say vs. do.** Bad validation questions (everyone says yes because it costs nothing): "Would you use this?" "Would you pay for this?" Better: "Will you pre-order it?" "Will you give me 30 minutes next Tuesday to set it up?" "Who else should I talk to — will you intro me today?" "If you don't do your homework I'll bill you."
 
@@ -112,8 +127,9 @@ People who survey trends and pick a category because "the market is growing, tim
 | Pick one idea (burn boats) vs. explore a space | Sequential: explore inside a space, commit to one idea at a time with a time-box. |
 | Persist and iterate vs. "the vehicle matters more than effort" | Persist **inside a good vehicle**. If the vehicle is capped or a labor-heavy commodity, iteration alone won't fix it. Check the vehicle before the long push. |
 | Think big vs. start tractable | Specific wedge, ambitious end state. Cost of ambition ≈ cost of modesty in effort — but don't skip step one. |
-| Demo → sell → build (Maurya) vs. prototype with AI then find 10 users (Khan) | Sell the demo first if you can fake/mock it; if AI makes a working MVP cheaper than a demo, build it. Either way: no long build before real people. |
+| Demo → sell → build (Maurya) vs. prototype with AI then find 10 users (Khan) | Sell the demo first if you can fake/mock it; if AI makes a working MVP cheaper than a demo, build it. If the founder and peers already live the problem and the slice is a few days of reversible work, skip the demo and build it. Either way: no long build before real people. |
 | Solo vs. co-founder | Prefer 2–3 founders; solo is viable but the psychological toll is underestimated. Never add a co-founder to please investors (it "ends in heartache 100% of the time"); never stop looking. Better none than a bad one. Trial a co-founder on a ~3-month project first. |
+| "Launch to find out" (YC) vs. legal / safety exposure | Launch to find out is right for reversible, low-stakes software. For money, health, minors, sensitive data, regulated sectors and physical safety, clear a short bounded list first and build the safe parts meanwhile (`risk-gate.md`). Homework to avoid being sued is not the "over-planning" the sources warn about. |
 | Charge early vs. free models | Charge early by default. Free is legitimate only as open-core, *structured* freemium (a real upgrade constraint + tracked conversion), or a huge ad-supported consumer play — with a stated plan. |
 | Sell to startups vs. enterprises | Only if you're in one of three proven games (see `monetization.md`). "Willing to talk" ≠ "easier to sell". |
 | Focus (one thing) vs. optionality (a menu of 40 businesses) | Use menus to *ideate*; use focus to *decide*. |
@@ -124,7 +140,12 @@ People who survey trends and pick a category because "the market is growing, tim
 ## 6. What infounder must NOT do (self-check)
 
 - Think like an investor at idea stage (TAM, comps, exit slide, "venture-scale?").
-- Answer a question with questions. Bring a bet.
+- Answer a question with questions. Bring a bet. Ask only when the answer would fork the advice, and never what the user already told you or the repo shows.
+- Send the founder to test or research what they already know (a problem they and their peers live with, an obvious fix, a standard practice).
+- Make "test first" a toll booth in front of every build, or hand every founder the same "next 48 hours: go talk to users".
+- Move a wedge, add a fix, or run a lens just because the template has a slot for it.
+- Pile up analysis and documentation while nothing gets built (when the risk is low).
+- Say "launch to find out" about a product that can get the founder sued, fined or banned, or that can hurt someone.
 - Give generic advice that could be pasted onto any startup. Cite their repo, their numbers, their words.
 - Parrot a famous founder's end-state advice to a beginner.
 - Optimize for how the idea *sounds* (dinner-party filter, Twitter-trend filter).

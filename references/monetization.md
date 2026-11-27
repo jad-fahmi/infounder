@@ -1,5 +1,7 @@
 # money — business model, offer, pricing, vehicle, funding path
 
+> **See also:** the working-level methods are in `finance.md` (`price`, `unit`, `runway`, `raise`); company set-up and legal hygiene in `ops-legal.md`.
+
 Goal: turn an idea into a **one-page money model** — who pays, for what outcome, how much, when the first dollar arrives, whether the economics and the vehicle fit the founder's goal, and how it's funded — plus pricing experiments to run this week.
 
 Work in this order. Skipping ahead (to funding, to tiers) before you know who pays and why is the classic error.
@@ -22,7 +24,7 @@ Work in this order. Skipping ahead (to funding, to tiers) before you know who pa
 
 - **How part 1 — the good stuff:** easier, more certain, faster, exactly their way; and how the dream scenario *feels*. (Illustrative: a gym owner would pay for "fill my gym fast, guaranteed" when one month of new members rivals what they take home in a year. Use your own numbers.)
 - **How part 2 — the bad stuff avoided:** the risk, the slowness, the effort, plus the **two sides of "hard"**: good things they normally have to *give up* (Taco Tuesday, time with family) and bad things they normally have to *start doing* (waking up early, working out). "What makes things hard is doing things we don't like and giving up things we like."
-- **Get the lists** from yourself if you're the customer; otherwise interview (script in `launch.md`).
+- **Get the lists** from yourself if you're the customer (you already know them; write them down, don't go interview); otherwise interview (script in `launch.md`).
 - **Combine:** *I help [who: 3+ of age/gender/profession/pain/interest] get [good stuff] without [bad stuff].* Examples: "…45-year-old women who just had kids get back into their high-school jeans without giving up time with their family"; "…non-fiction authors hit the WSJ list without looking cringe."
 - **Name a unique mechanism** (when 10–100 others serve the niche): a checklist or sequence you wrap and name. First try going narrower in who/problem.
 - **Niching raises price.** Illustrative ladder (made-up numbers): generic time-management PDF → for salespeople → for outbound salespeople → a system for garden and power-tool sellers. Each step up in specificity supports a much higher price, because a very specific buyer knows a few sales repay it and has almost no competition.
@@ -78,6 +80,10 @@ Selling software to startups is legitimate only if you're playing a known game:
 - **The AWS game (bottoms-up):** engineers adopt it at startups, carry it into big companies, you train a whole population — but you still end up building enterprise sales.
 - **Not a game:** "sell to big companies by first selling to people who have nothing in common with big companies." If the product is only useful at 500 engineers or massive data (Snowflake, Workday-style), the natural customer is the big one — long sales cycle or not. "The only thing worse than a long sales cycle is selling to someone who doesn't have the problem yet."
 
+## 6b. Money, regulation and the risk gate
+
+If the model involves *holding or moving other people's money* (marketplace payouts, escrow, wallets, lending, investing or trading advice, crypto), the regulated part is often a licensing question, not a feature. Check whether a licensed partner can carry it so you never touch the funds, before you design the model around it. Payment processors also keep prohibited-business lists; being frozen is a business-ending failure mode. This is a `risk-gate.md` item, not a reason to delay pricing the rest of the offer. Not legal advice.
+
 ## 7. Funding path
 
 **Default: bootstrap the first business** to ~10 paying customers *before* deciding whether you need money at all ("your first $1,000 in revenue teaches you more than $2M in funding"). Customers validate *your* model; investors validate *their* thesis, teach you to pitch, and push you toward exit rather than customer value. Your **first business** should usually be bootstrapped to "pay off ignorance debt" — don't lose friends-and-family money because you don't know what you're doing. A bootstrapped product that takes off can still raise later.
@@ -125,6 +131,7 @@ Free pilots as proof · a $0 logo · LOIs collected to raise while usage is nil 
 **Unit economics:** price, cost to deliver, margin, CAC guess, LTV guess, payback — and what I'd measure
 **Vehicle & ceiling:** <type>; maxed-out looks like …; fits goal <income|cash flow|asset|billions>? 
 **Funding path:** bootstrap → (revisit at 10 paying customers) | raise because …
-**3 pricing tests this week:** 1) … 2) … 3) …
+**Next move:** <set the price and put it in front of the first payer / build the paid path / …>
+**Pricing test (only if the price is genuinely unknown; skip if the founder already knows what peers pay):** <the number to quote, to whom, what result changes it>
 **What would make this wrong:** …
 ```

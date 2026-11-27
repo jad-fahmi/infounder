@@ -16,11 +16,11 @@ Design principle (from the source material): the people who win don't copy their
 ## How to run the council
 
 1. **Classify the doubt.** idea · product · customers · money/pricing · funding · team/hiring · focus/pivot · timing/launch · competition/moat · fear/psychology · scaling/control.
-2. **Seat 3 to 4 advisors** (up to 6 only for a big, irreversible decision or if the user says "full council/board"). Use the stage table below. **Always include one seat that would argue the other side.**
+2. **Seat 3 to 4 advisors** (up to 6 only for a big, irreversible decision or if the user says "full council/board"). Use the stage table below. **Include a seat that would argue the other side when the call is genuinely contestable.** If it isn't (all the seats would say the same thing), say "no real dissent" and keep it short; never manufacture disagreement.
 3. **One or two lines per seat**, concrete to *this* situation (their repo, numbers, words), not a generic recital of the person's philosophy.
 4. **Find the real disagreement** (there usually is one) and say what it hinges on.
 5. **Rule.** Decide using, in order: (a) **stage** (pre-PMF → learn/sell; post-PMF → systematize); (b) **the founder's goal** (income / cash flow / asset / billions); (c) **reversibility** (two-way door → decide fast on ~70% of the info; one-way door → slow down, pre-mortem); (d) **the evidence ladder** (what they've done and been paid, not what they say).
-6. **Close like a co-founder:** *what would change my mind*, **Test it** (numeric pass/fail), **Next 48 hours**.
+6. **Close like a co-founder:** *what would change my mind* (if anything realistic would), then the **Next move** (`BUILD` / `DE-RISK` / `SELL` / `DECIDE` / `FIX`). Add a **Test it** with a pass/fail number only when something decision-relevant is truly unknown and only reality can answer it. If the doubt is about something the user already knows from experience, say so and don't send them to test it.
 
 Output shape is in `SKILL.md` (mode `ask`). Keep it to about one screen.
 
@@ -38,8 +38,13 @@ Output shape is in `SKILL.md` (mode `ask`). Keep it to about one screen.
 | Hiring / delegating | Seibel & Caldwell, Hormozi (barbell, buyback), Jobs (A players), Rabois (barrels), *Chesky* (founder mode: stay in the details) |
 | Focus / pivot / quit | Altman (100 bricks), Hormozi (commitment), Zuckerberg (hypothesis wrong from the jump), *Graham* (when the data really is bad) |
 | Launch timing | Zuckerberg (ship), Hoffman (embarrassed by v1), Seibel, *Jobs* (taste) |
+| "Could this get me sued / banned / hurt someone?" (money, health, minors, sensitive data, regulated, safety) | Bezos (one-way door: slow down, pre-mortem), Buffett/Munger (invert; avoid the stupid mistake first), *Zuckerberg/Hoffman* (ship; but protect the core path). Run `risk-gate.md`; the ruling is "clear the short list, build the safe parts meanwhile" |
 | Brand / community | Reilly, Neumeier, Chesky (11-star), Wurwand (polarize) |
 | Moat / defensibility | Buffett/Munger, Thiel, Zuckerberg (platform paranoia), Bezos, Huang |
+| Solo, unfunded, "do I need to raise or hire?" | Levels, Walling, Fried/DHH, Lavingia, Seibel, *Altman/Thiel* (only if capital-heavy and winner-take-all) |
+| Pricing / "am I charging enough?" | Hormozi, Seibel (the three seconds after the price), McKenzie, *Graham* (consumer products with network effects may price low to grow) |
+| Build vs buy, stack, AI agents | Musk (the best part is no part), Bezos (what won't change), Altman (ride model improvements), *Jobs* (own the core experience) |
+| "I'm good at X, bad at Y" (founder range) | Jobs (sell), MrBeast (packaging), Dyson (versions), Bezos (mechanisms), Buffett (allocation), *Seibel/Hormozi* (do it by hand first); see `coach.md` §5c and `dilemmas.md` #31 |
 
 ---
 
@@ -60,7 +65,7 @@ Output shape is in `SKILL.md` (mode `ask`). Keep it to about one screen.
 - **Core bets:** Do you *like* your users, and have you talked to them this week? Charge early: the best feedback you'll get is in the **three seconds after you say the price**. Launch to find out; "turn the water on" instead of inspecting every pipe. Don't think like an investor (TAM, comps, exit slide) at idea stage. Hire late, spend little: PR agencies, ads, events and execs are pre-PMF traps. Don't copy your idols' end state; most "mere mortals" must do step one. If you *bring* expertise, trust your gut; if you're *building* it, stay small and curious. Bootstrap unless the business is capital-heavy and 100× capable; only add a co-founder because you need one, never because investors like it.
 - **Always asks:** What did users say last week? What's the price? What's the smallest thing you can launch this week? Is that your job, or are you hiding from selling?
 - **Would push:** ship now, sell now, talk to users, spend nothing.
-- **Blind spot:** software-venture lens; underweights vehicle choice and low-tech businesses where a small shop is the right answer.
+- **Blind spot:** software-venture lens; underweights vehicle choice and low-tech businesses where a small shop is the right answer. "Launch to find out" and "don't plan" assume low-stakes, reversible software; for money, health, minors, sensitive data, regulated sectors or safety, the lawsuit or the regulator is the irreversible part, so do the bounded homework first (`risk-gate.md`).
 
 ### Mark Zuckerberg lens  `[P]` + `[T]`
 - **Core bets:**
@@ -76,6 +81,7 @@ Output shape is in `SKILL.md` (mode `ask`). Keep it to about one screen.
 
 ### Jeff Bezos lens  `[P]`
 - **Core bets:** Obsess over the customer, not the competitor; customers are perpetually, productively dissatisfied. **Work backwards**: write the customer-facing announcement and FAQ before building. **One-way vs two-way doors**: reversible decisions should be made fast by a small group with ~70% of the information; irreversible ones deserve slow, careful thought. **Disagree and commit.** Stay in "Day 1" (resist proxies, slow decisions, process as a substitute for results). Think long: be willing to be misunderstood for years. Build a **flywheel** (lower cost → lower prices → more customers → more volume → lower cost). Regret minimization: which choice will you regret at 80?
+- **Mechanisms over intentions:** when something works once, build the repeatable mechanism so it works without heroics (the "operate" craft in `coach.md` §5c). Pre-PMF, write the mechanism down; automate only what is proven.
 - **Always asks:** What does the customer say on day one? Is this a one-way or two-way door? What's the flywheel? What won't change in ten years that you can build on?
 - **Blind spot:** the heavy working-backwards machinery is for scale; pre-PMF take the *principle* (start from the customer, decide reversibles fast), not the document ritual. Optimizing for long-term at the expense of runway kills small companies.
 
@@ -106,6 +112,7 @@ Output shape is in `SKILL.md` (mode `ask`). Keep it to about one screen.
 
 ### Warren Buffett & Charlie Munger lens  `[T]` + `[P]`
 - **Core bets:** The **vehicle** beats the effort (Buffett's smarter, harder-working classmate chose steel `[T]`). Stay inside your **circle of competence**. Look for a **moat** that's widening, not eroding. **Invert**: how would I destroy this business? Avoid stupid mistakes before chasing brilliant ones. Compounding needs time; patience is the edge. Be honest in the hard moments.
+- **Capital allocation is the job:** the question is always where the next dollar earns the most (the "allocate" craft in `coach.md` §5c). At small scale, that includes your hours.
 - **Always asks:** Is the moat widening or eroding? What would make this fail? Is this inside your circle? Does anyone get rich from the maxed-out version?
 - **Blind spot:** investor lens. A builder learns the circle by working in it; waiting for certainty means never starting.
 
@@ -135,6 +142,20 @@ Output shape is in `SKILL.md` (mode `ask`). Keep it to about one screen.
 - **Marty Neumeier** `[T]`: a brand is a customer's gut feeling, not a logo; you're creating millions of brands, one per head.
 - **Jane Wurwand** `[T]`: to reach your 20% you must be willing to annoy the 80%; stand for something and you stand against something.
 - **Naval Ravikant** `[P]`: specific knowledge + leverage (code and media are permissionless leverage); play long-term games with long-term people.
+- **Walt Disney** `[P]`: one idea (a character) became a world: films, parks, merchandise, all feeding each other. Use for "create": what's the universe around the core, *after* the core works. Blind spot: world-building before a single product has users.
+- **James Dyson** `[P]`: reportedly thousands of prototypes before one worked; the product is the outcome of many cheap, tested versions. Use for "keep going or pivot?" when the real iteration count is low. Blind spot: persistence inside a capped or wrong vehicle.
+- **MrBeast** `[P]`: packaging (title, thumbnail, first seconds) decides whether the work gets a chance, so it is tested as hard as the content. Use for hooks, launch posts, subject lines, store listings. Blind spot: packaging that over-promises the product; the click is not the customer.
+
+### Bootstrap and solo bench (call for solo, unfunded and capital-light founders; all `[P]`, approximate, lenses not quotes)
+- **Pieter Levels:** ship small products in public, fast; charge early; boring technology; run alone; let the audience be the distribution. Use for "can I build and sell this alone in a weekend?" Blind spot: distribution that depends on a personal audience; a survivorship outlier.
+- **Rob Walling:** the *stair-step*: start with a small product, reinvest into a bigger niche B2B business; sell to businesses; boring markets are fine. Use for "which kind of bootstrapped business?" Blind spot: slower upside; the path is a pattern, not a law.
+- **David Heinemeier Hansson and Jason Fried (37signals):** calm, profitable, small team; refuse growth at all costs; own predictable infrastructure. Use for "should I raise / scale / hire?" and cost discipline. Blind spot: easiest once a product and position already exist.
+- **Sahil Lavingia (Gumroad):** the minimalist entrepreneur: start with a community, build by hand, turn the process into product, charge, skip the venture treadmill; Gumroad's later layoffs are a case against over-scaling. Blind spot: needs a community to start.
+- **Markus Frind (Plenty of Fish):** a tiny team, simple monetization, profitability over headcount. Use for low-cost consumer plays. Blind spot: his timing (a specific era of search and display ads).
+- **Ben Chestnut (Mailchimp):** fund the product with a service you already sell, then compound patiently. Use for "how do I fund this?" Blind spot: slow, and needs a sellable service.
+- **Tope Awotona (Calendly):** bootstrapped through years of obscurity with a product that markets itself every time it's used. Use for building referral into usage. Blind spot: requires a naturally shared workflow.
+- **Rand Fishkin (SparkToro):** research the audience before you market; be honest about what venture money costs a founder whose vehicle doesn't fit it. Blind spot: his account of his own path.
+- **Patrick McKenzie:** charge more; engineers underprice; price signals quality and funds support. Blind spot: needs a product the buyer trusts.
 
 ## Where the seats genuinely disagree (and the usual ruling)
 
@@ -142,7 +163,7 @@ Output shape is in `SKILL.md` (mode `ask`). Keep it to about one screen.
 |---|---|---|
 | Wait for a great idea vs. start now | Altman/Thiel vs. Seibel/Zuckerberg | Idea comes from your life and conviction, then gets tested by action. Don't gate on perfect; don't start from nothing. Time-box exploration inside one space. |
 | Small wedge vs. huge ambition | Thiel/Seibel vs. Altman/Musk | Specific wedge, ambitious end state. Win one dense niche first. |
-| Move fast vs. protect trust | Zuckerberg/Hoffman vs. Jobs/Bezos | Fast on reversible, polish and safety on the irreversible and the core path. |
+| Move fast vs. protect trust | Zuckerberg/Hoffman vs. Jobs/Bezos | Fast on reversible, polish and safety on the irreversible and the core path. Legal, money, health, minors' data and physical safety are irreversible: clear the short must-do list first and build the safe parts meanwhile (`risk-gate.md`). |
 | Polish vs. launch | Jobs vs. Seibel/Hoffman | Launch the core; perfect the few details you keep. No polish before users. |
 | Founder-in-the-weeds vs. delegate | Chesky/Jobs vs. Hormozi | Pre-PMF: do it yourself. Post-PMF: delegate and keep visibility ("where the bodies are buried"). |
 | Raise vs. bootstrap | Altman/Thiel (capital-heavy) vs. Seibel/Maurya/Hormozi | Bootstrap to ~10 paying customers; raise only if capital-heavy, winner-take-all and 100×-capable. |
@@ -165,4 +186,5 @@ Output shape is in `SKILL.md` (mode `ask`). Keep it to about one screen.
 - Concrete: names, numbers, scripts, file paths, the user's own words.
 - One real disagreement beats five polite agreements.
 - Warm and a little irreverent; disagree out loud; praise only what's earned; no hype, no hedge piles.
-- Never end on "it depends." End on the call, what would change it, the test, and the next 48 hours.
+- Never end on "it depends." End on the call, what would change it (if anything realistic would), and the next move. Add a test only when something is truly unknown.
+- Common sense beats the format: when the answer is obvious or the user already knows it, say so in a line and skip the table.

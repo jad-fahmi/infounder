@@ -2,7 +2,7 @@
 
 Load this in `ask` mode when the user's doubt matches one of these. Each entry is a **default call** with the seats behind it (see `council.md`), the strongest dissent, and a test. These are starting points: adapt to the founder's stage, goal and repo; never paste them verbatim. Where the user's facts change the answer, say so.
 
-Format: **Call** → **Why (seats)** → **Dissent** → **Test**.
+Format: **Call** → **Why (seats)** → **Dissent** → **Test**. Use the Test line only when the doubt turns on something genuinely unknown; if the user already has the answer from their own experience, skip it and give the next move. Dissent likewise only where a real one exists.
 
 ---
 
@@ -32,7 +32,7 @@ Format: **Call** → **Why (seats)** → **Dissent** → **Test**.
 **Call:** Pick the one you can reach paying customers for fastest this month and burn the boats. Parallel ideas give you bad data and a third of your attention each.
 **Why:** Hormozi (niche-slap; commitment is the elimination of alternatives); YC "pick one idea and go deep"; Altman (iterations).
 **Dissent:** Thiel: pick the one with the best secret, not the quickest. Rule: if two are tied on reach, take the bigger secret.
-**Test:** 48-hour test per idea (a landing page, 10 DMs, a pre-order link). Highest pre-orders wins; the others go in a drawer for 90 days.
+**Test:** First, check whether one is a problem you live with and can build in days: if so, that's the pick, build it. Only on a genuine tie, give each a cheap demand probe (a landing page, 10 DMs, a pre-order link); highest pre-orders wins and the others go in a drawer for 90 days.
 
 **5. "My idea feels too small or too boring."**
 **Call:** Small and boring are features: fewer entrants, faster first dollar. Start tiny and expand; boring categories have a higher hit rate than fun ones.
@@ -41,7 +41,7 @@ Format: **Call** → **Why (seats)** → **Dissent** → **Test**.
 **Test:** Can you name the *next* adjacent customer after the first 100? If yes, the market isn't the constraint.
 
 **6. "Should I build first or sell first?"**
-**Call:** Sell first if you can fake the demo; build first only if a working version is cheaper than a demo (often true with AI). Either way, no multi-month build before real people have seen it.
+**Call:** Build first when you and your peers already live the problem and a working slice is cheaper than a demo (often true with AI): ship it to those peers. Sell first when the build is expensive, hardware, regulated or you can fake the demo convincingly. Either way, no multi-month build before real people have seen it.
 **Why:** Maurya (demo → sell → build); Houston (a three-minute video *was* Dropbox's MVP); Seibel (turn the water on).
 **Dissent:** Jobs: if the core experience is taste-dependent, a mock won't convey it; build the one thing well, small.
 **Test:** A demo or prototype plus a pre-order or paid pilot link. Pass = 3 of 20 shown commit money or a calendar slot.
@@ -162,7 +162,7 @@ Format: **Call** → **Why (seats)** → **Dissent** → **Test**.
 ## Launch, brand, safety
 
 **26. "When should I launch?"**
-**Call:** Now, for anything reversible. Embarrassing v1 beats a perfect v6 that nobody asked for. Exceptions: the core path of trust-critical products (payments, health, email), and abuse/cost safety (rate limits, spend caps; see `ai-era.md`).
+**Call:** Now, for anything reversible. Embarrassing v1 beats a perfect v6 that nobody asked for. Exceptions: the core path of trust-critical products (payments, health, email); abuse/cost safety (rate limits, spend caps; see `ai-era.md`); and anything touching money, health, minors, sensitive data or safety, where launch is a one-way door: clear the risk-gate list first (#33).
 **Why:** Zuckerberg/Hoffman (ship); Seibel (launch to find out); Jobs (don't ship junk, ship *less*).
 **Test:** Put it in front of 10 strangers this week. Pass = 3 reach the aha unaided.
 
@@ -187,7 +187,109 @@ Format: **Call** → **Why (seats)** → **Dissent** → **Test**.
 
 ---
 
+## Founder range
+
+**31. "I'm great at one part (ideas / building / selling) and weak at the rest."**
+**Call:** Name the one weak craft that blocks your *current* stage and cover it by hand this week; don't hire for it or wait to "get good." Pre-PMF the order is **sell → package → iterate**; operations and capital allocation get heavy later. If you're "the idea guy," know that ideas are the cheap part; sell one to five strangers before you refine it. → `coach.md` §5c.
+**Why (seats):** Jobs (make them care before they understand the features); MrBeast/Hormozi (packaging and hooks decide if you get a chance); Dyson (versions, not genius); Bezos (build the mechanism once it works); Buffett (where does the next dollar go); Seibel/Hormozi (do it yourself first, hire the barrel post-PMF).
+**Dissent:** Buffett/Munger (stay in your circle; pair with a partner strong in your gap). Right once there's traction and a clear gap; wrong if it's a way to avoid selling.
+**Test:** Pick the weakest blocking craft and do its cheapest move in 7 days (`coach.md` §5c table). Pass = one measurable output: 5 pitch conversations logged, or 10 packages tested on 20 people, or version N+1 shipped against a written hypothesis.
+
+---
+
+## Build, risk and research
+
+**32. "I already know the problem is real: I and people I know live it. Do I still need to validate?"**
+**Call:** Not the problem. Lived pain is real evidence that it's real and acute; re-testing it is theatre. What's still open is whether they'll *pay* and whether *your solution* fits. If the slice is a few days of work, build it and hand it to the peers who live the problem; their use and their willingness to pay are the test.
+**Why:** Hormozi (people like you; being the prospect beats researching the prospect); Seibel (launch to find out); Graham (build what you wish existed).
+**Dissent:** Maurya: peers are friendly; get one stranger or a price quote before you invest more. Fair for a long build, overkill for a weekend slice.
+**Next move:** `BUILD` the smallest slice for those peers. Name one number that would make you change course (e.g. none of them use it twice, none will pay).
+
+**33. "My app could get me sued / it's regulated / it handles money, health, kids or sensitive data."**
+**Call:** This is the exception to "just ship": do bounded homework first and build the safe parts in parallel. Name the specific feature that triggers the risk, look for the product change that designs the exposure out (let a licensed partner hold the money, skip the health data, exclude minors, use the official API), then clear the short must-do list with the right person (a qualified lawyer, the regulator's guidance, the platform's policy). Time-box it and set the date building resumes. → `risk-gate.md`.
+**Why:** Bezos (one-way vs two-way doors); Buffett/Munger (avoid the stupid mistake first); Seibel/Zuckerberg on speed still apply to everything that isn't the risky part.
+**Dissent:** Zuckerberg/Hoffman: ship the core now. Right for the harmless parts (build them), wrong for real users, real money or real data before the blockers are cleared.
+**Next move:** `DE-RISK` the top blocker (one consult or one design change) while you `BUILD` the safe slice. Not legal advice; a qualified professional decides.
+
+**34. "I keep researching, planning and documenting, and nothing gets built."**
+**Call:** If the risk is low, stop researching and build. Planning is a way to avoid the exposure of shipping. Pick the smallest slice a real person could use, set a ship date inside a week or two, and write down only what blocks the first slice. If the risk is not low (#33), keep only the must-clear list and build the rest.
+**Why:** Zuckerberg (ship, measure, repeat); Seibel (turn the water on); Altman (100 bricks); Maurya (a perfect plan is a plan for never starting).
+**Dissent:** Bezos: for one-way doors slow down, but that applies to the one risky item, not to the whole project.
+**Next move:** `BUILD` the slice; `DECIDE` the ship date today. If you can't pick a slice, that's the one thing to decide first.
+
+---
+
+## Operating, building and scaling a solo company
+
+**35. "Should I run ads now?"**
+**Call:** Not until the offer already converts without them and you know your CAC ceiling. Ads amplify a working offer; they don't repair a leaky one. Use warm outreach, partners or content to find the offer first.
+**Why:** Hormozi (volume on warm channels, ads when the offer is proven); Seibel (don't scale before pull); Graham (growth is the goal, but only of something people want).
+**Dissent:** Hormozi: once cracked, ads "print clients on demand" for a service business with a proven offer. Fair *after* the preconditions in `channels.md` §5.
+**Next move:** `DECIDE` whether the four preconditions hold (converts organically, CAC ceiling, tracking, matching page); if so `ads`, with a kill rule set first.
+
+**36. "SEO or social first?"**
+**Call:** Pick by how the buyer's need shows up. A need people *search* for (urgent or comparison intent) → search and comparison pages; a latent need nobody is searching for → social, content or partners. If you need customers this quarter, do outbound now and start one compounding asset in parallel.
+**Why:** Hormozi (the channel you'll actually do daily); Seibel (one channel until it works); Bezos (invest in what won't change: people keep searching and keep learning).
+**Dissent:** Zuckerberg-style: be where attention already is. True for consumer products; check intent first.
+**Next move:** `DECIDE` panic or plan (`channels.md` §1), then `seo` or `social`.
+
+**37. "Build it or buy it? (auth, payments, email, analytics...)"**
+**Call:** Buy the commodity; build the thing customers choose you for. Check the export path and the cost cliff before you commit.
+**Why:** Musk ("the best part is no part"); Bezos (what won't change: customers want it to work); Seibel (launch fast).
+**Dissent:** Jobs/Chesky: own the core experience. Right for the product's heart, wrong for login.
+**Next move:** `BUILD` with the managed service; `cost` the cliff.
+
+**38. "Should I rewrite it in a better stack?"**
+**Call:** No, unless a *measured* constraint blocks the next six months of customer-visible work. A rewrite stops shipping while competitors and customers move.
+**Why:** Seibel and Zuckerberg (ship, measure, repeat); Altman (100 bricks).
+**Dissent:** Musk: first-principles redesign when the constraint is real. Make it a ring-fenced module, not the whole product.
+**Next move:** `DECIDE` the constraint in one sentence and its cost per month; if it's thin, `FIX` in place (`arch`).
+
+**39. "Should I add an AI feature?"**
+**Call:** Only if the job needs fuzzy language or judgment, you can measure it works, and a lab shipping it wouldn't erase you. Start with one well-prompted call and a 20-50-case eval set before any agent.
+**Why:** Altman (build what gets better as models improve); Buffett/Munger (moat); Hormozi (outcome ownership).
+**Dissent:** Seibel: users first; if they aren't asking, don't.
+**Next move:** `agent` (the decision and the eval plan) before `BUILD`; `cost` the per-task price.
+
+**40. "Is my price too low?"**
+**Call:** Probably, if nobody objects, negotiates or asks "why so cheap?". Raise it for *new* customers, grandfather the old, and lead with the value you added.
+**Why:** Hormozi (price off the value delta); Seibel (the three seconds after the price); McKenzie (underpricing is the common founder error).
+**Dissent:** Graham: a consumer product with network effects can price low to grow, if the growth loop is real.
+**Next move:** `DECIDE` the new price today; `price` for tiers; watch conversion and churn for 60-90 days.
+
+**41. "Should I hire a freelancer or assistant?"**
+**Call:** Yes for a bounded outcome you've already done by hand enough to specify, with a paid trial project. No for outsourcing something you don't understand yet.
+**Why:** Hormozi (buy back your lowest-value hours); Rabois (hire barrels, not hands); Seibel (do it yourself until it's a pattern).
+**Dissent:** Chesky: pre-PMF, stay in the details; the learning is the point.
+**Next move:** `hire` (outcome, scorecard, trial project); `automate` first if a script would do.
+
+**42. "Can I buy reviews or run a free-giveaway push to jump-start my store ranking?"**
+**Call:** Don't buy or incentivize reviews or chart positions: store rules prohibit manipulating ratings and discovery and the downside is removal. A time-boxed free promotion can be a legitimate experiment if you never ask for ratings in exchange and you judge it by the cohort's paid conversion, not downloads.
+**Why:** Buffett/Munger (avoid the stupid mistake first); Hormozi (distribution matters; so does not getting banned).
+**Dissent:** growth-hack camp: spikes help ranking. Real but short-lived, and unverified for conversion.
+**Next move:** `DE-RISK` by reading the current store policy; `BUILD` the organic loop (rate after a win); optional `experiment` with a stated metric.
+
+**43. "I'm burning out building this alone."**
+**Call:** Treat it as a constraint on the plan, not a character flaw. Cut scope, schedule recovery, fix the isolation (a peer group, one advisor), and reduce the single point of failure. If it feels bigger than work stress, talk to a professional.
+**Why:** Hormozi (commitment needs a sustainable engine); Seibel (stay alive); Bezos (regret minimization: a long game needs a person who's still here).
+**Dissent:** Musk: grind through it. It works for few and the survivors are the ones who tell the story.
+**Next move:** `coach` (fear vs data), then `week` (energy line, stop list); `ops` for the bus-factor document.
+
+**44. "Someone wants to acquire my small product. Do I sell?"**
+**Call:** Decide your walk-away number *before* the call from your goal: what the business would plausibly earn you over the next several years after risk and your time. Do diligence on the buyer and read earn-outs as risk. Get a professional on the paper.
+**Why:** Buffett (price vs value); Bezos (regret minimization); Seibel (clarity on the goal).
+**Dissent:** Thiel: the best companies don't sell early. True when the compounding is real and you want that game.
+**Next move:** `DECIDE` the number and the conditions (`log` it); `legal` for the agreement; `raise` (alternatives to raising) if you need capital instead.
+
+**45. "A big customer wants custom features."**
+**Call:** Build it only if it's already on your roadmap or they pay for the work at a price that covers the opportunity cost; otherwise decline politely. Custom work for one account is how a product becomes a consultancy.
+**Why:** Jobs (focus is saying no); Seibel (the product is the point); Graham (ramen-profitable revenue can buy time, so price the work, don't give it away).
+**Dissent:** pragmatists: early revenue from a marquee logo is real. Fine if it's priced and it moves the roadmap.
+**Next move:** `DECIDE` roadmap-or-paid; reply with the scope and price; `feedback` to see if others want it.
+
+---
+
 ## Using this file
 - If no entry fits, run the generic protocol in `council.md` and state which stage and goal you assumed.
 - If two entries conflict for this founder, say so and rule on stage, goal, reversibility and evidence.
-- Every call ends with a test with a pass/fail number and the next 48 hours. The numbers above are infounder's own starting thresholds, not source claims. Adjust to the business.
+- Every call ends with a next move. Add a test with a pass/fail number only when something is truly unknown and only reality can answer it. The numbers above are infounder's own starting thresholds, not source claims. Adjust to the business, or drop the test if the user already knows the answer.

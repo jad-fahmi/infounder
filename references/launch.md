@@ -1,5 +1,7 @@
 # launch — getting the first customers and users
 
+> **See also:** `sell` (a repeatable sales process: `sales.md`), `liftoff` (the public launch: `channels.md` §6), `persona` and `interview` (`research.md`), `partner` (`sales.md` §2).
+
 Goal: a concrete **14-day plan** to land the first 10 — with the exact person, place, script, daily volume, free-pilot terms, and a pass/fail. First-10 work is manual, personal and a little embarrassing on purpose; that's how you learn before you automate.
 
 ---
@@ -22,14 +24,17 @@ Goal: a concrete **14-day plan** to land the first 10 — with the exact person,
 ### a) Pick your who — "the room test"
 Three buckets: **(1) people like you**, (2) people you've already helped, (3) people you think are underserved. Default to (1): you know their pains, demographics and hopes, so you skip research — and you become a missionary. **Narrow with at least 3 of 5 frames:** age, gender, profession, problems/pains, interests/passions. *"If you could fill a room with one type of person you'd be excited to help, what do they do, what do they care about, what are they suffering from?"* (e.g. "35-year-old male accountants bored at work".)
 
-### b) Answer the buyer-habits questions (≈1 hour)
-Where does the target customer actually spend their time? What does their average day look like? How often do they check email? Do they go to conferences — which? Are they on Reddit? LinkedIn? Do they pick up the phone? Do they ask friends for recommendations? Which newsletters do they read? If you can't answer concretely, you haven't spent enough time with real customers — fix that first. **Pick the channel where the buyer lives, not where outreach is convenient.** (Cold email is easy, laptop-based and has tooling — and fails for school administrators, property managers, insurance agents and truck dispatchers. One founder closed more at a trade-show floor in 3 days than in 3 months of cold email.)
+### b) Answer the buyer-habits questions (≈1 hour; skip what you already know)
+If the founder *is* the customer or lives in the buyer's world, answer these from that knowledge now and move on; don't send them off to research their own people. Where does the target customer actually spend their time? What does their average day look like? How often do they check email? Do they go to conferences — which? Are they on Reddit? LinkedIn? Do they pick up the phone? Do they ask friends for recommendations? Which newsletters do they read? Only if you genuinely can't answer concretely do you need more time with real customers; then do that first. **Pick the channel where the buyer lives, not where outreach is convenient.** (Cold email is easy, laptop-based and has tooling — and fails for school administrators, property managers, insurance agents and truck dispatchers. One founder closed more at a trade-show floor in 3 days than in 3 months of cold email.)
 
 ### c) Write the one-liner
 *I help [who] get [outcome] without [dread].* ("shoot — that's me.") For a quick offer: "I created a product that helps [target customer] solve [problem]. Would you like to try?" — clean, no buzzwords.
 
 ### d) Decide what's free and what's paid
 See "Free pilot terms" below. Default is paid; free only with skin in the game.
+
+### d2) Risk check before you collect money, data or consent (only if it applies)
+If the product touches money, health, minors, sensitive data, regulated sectors or safety, clear the blockers in `risk-gate.md` before outreach or the first charge; for ordinary software, hygiene is enough (a privacy policy and terms, honest claims, email/SMS opt-in per §7b). A pitch that makes a health, financial or legal claim is itself a risk item. Don't let this stall outreach on products it doesn't apply to.
 
 ### e) Findability plumbing (if you have a website; 1-2 hours, once)
 Not a growth strategy and too slow to be your only channel pre-PMF, but free to set up. Verify the site in **Google Search Console** and **submit the XML sitemap**; give every page a unique title and meta description and one H1; make key pages answer real customer questions clearly (good for classic **SEO** and for being cited by AI answer engines: **GEO**); add schema.org markup where it fits; and if you serve a local or service-area market, claim and complete your **Google Business Profile**. Checklist in `ai-era.md` §4. Then go back to outreach: the first ten customers come from conversations, not rankings.
@@ -107,6 +112,32 @@ Other probes: "How much do you pay today to deal with this?" · "What did you tr
 
 ---
 
+## 4b. Demand tests (only for what's genuinely unknown: will strangers want it, and pay)
+
+**Use only when** the unknown is demand or willingness to pay, testing is cheaper than building, and the problem isn't already lived by you and your peers (`SKILL.md` common-sense rules 2-3). If the smallest slice ships in days, build it and let that be the test. Provenance: a "test demand before you launch" carousel (fake storefront, free samples, $1 pre-orders, TikTok poll, bad reviews, race to 10, build in public) plus a research pass (Mom Test notes, First Round on Superhuman, Paul Graham, vendor waitlist data; Nov 2026).
+
+**The Mom Test rules** (a reader's notes on the book, not the book): talk about *their life*, not your idea · ask about **specific past behavior and current workarounds**, never "would you buy / how much would you pay" · listen more than you talk. Compliments cost nothing and are bad data.
+
+**What counts as a commitment** (this is the evidence ladder in practice): **time** (a scheduled follow-up), **reputation** (an intro to a decision-maker), **money** (a deposit, pre-order, LOI). "The only real failure is not asking for a commitment." A signup is the weakest rung; a deposit is far stronger than any survey (stated-preference methods have confirmed hypothetical bias).
+
+**The menu (pick the cheapest that answers your unknown):**
+| Test | How | Reads as evidence when | Caveat |
+|---|---|---|---|
+| **Fake storefront / smoke test** | Landing page before the product: images, description, email field, plus a small paid test (Google and Meta). Track daily traffic and signups | The page's promise matches the real offer, traffic is cold, and the number is judged against a **pre-set threshold** | The carousel's "50-100 signups in a week = onto something" is folklore. Waitlist-to-paid is typically ~5-25% and visitor-to-signup ~1-3% cold, ~5-10% mixed, ~15-35% warm (vendor data): 148 signups ≈ 7 customers, a signal, not a business. At ~$0.70-$1.90 a click, $500 buys ~260-700 clicks (directional) |
+| **$1 (or small) pre-order** | "Reserve yours for $1," a clear delivery date, social proof only if real ("98 reserved" only when true), an email flow to the deadline | Strangers pay | **Only take money if you will deliver or refund.** Charging for something you can't ship, fake counters and fake scarcity are consumer-protection problems (`growth.md` §8, `risk-gate.md`). Say "launching soon," not "in stock" |
+| **Free samples for honest feedback** | Give the product to people you don't know: events, markets, groups, blind tests, a landing page | They *come back* or ask to buy (a repeat request is the signal, not a kind word) | Physical goods and food/supplement/skin products: compliance first (`risk-gate.md`). Unknown people, not friends |
+| **TikTok / social poll** ("would you buy this?", "is this dumb or genius?") | Post the concept and ask | Low rung. It's *interest*, not demand. Useful for hook and packaging language. Upgrade it by pointing the audience to a waitlist or a deposit | Opinion polls are the weakest evidence. Don't decide a quit-your-job question from comments |
+| **Pain swipe file** | Mine competitors' 1-2 star reviews (`marketing.md` §1 item 4) | You find a repeated, specific pain that you can solve | It tells you *what to build and say*, not whether they'll pay you |
+| **Build in public** | Share the process before there's a product, ask what they want, start a waitlist | People give time, intros or money | Views and likes aren't traction |
+
+**"Race to 10" (a Reddit-origin heuristic, not a law) `[test]`:** get ~10 of each, as fast as you can: organic unique visitors · email subscribers who aren't family or friends · people who unaided shared the product · **paying customers** · testimonials from payers willing to be public · non-branded keywords ranking top-10 (a long-term goal). Useful as a scoreboard; the paying-customers line is the one that matters (`rate.md` rung ≥ 4).
+
+**After real users exist: the PMF survey `[strong: First Round / Sean Ellis]`.** Ask people who used the product **at least twice in the last two weeks**: "How would you feel if you could no longer use it?" **≥40% "very disappointed"** is the benchmark (Ellis benchmarked ~100 startups; Superhuman went 22% → 33% by narrowing to the right persona, then 58% after three quarters of roadmap work; Slack scored 51% in a 2015 sample of 731 users). Directional from ~40 respondents. Mine the "somewhat disappointed" who named the core benefit; split the roadmap between doubling down on what the very-disappointed love and removing blockers. Meaningless before real active users; before launch use the commitment ladder above. The "25-40% approaching fit" bands you see online aren't from Ellis.
+
+**Decide before you test (pre-register):** write the spend, duration, success threshold and decision date *first*; outcomes are scale · persevere · pivot · kill. **Segment before you kill:** a weak result in a broad audience may just be the wrong segment. Match the test to the unknown and don't run all of them (`SKILL.md` law 1, no quotas).
+
+---
+
 ## 5. Free pilot terms (when you must give before you get paid)
 
 1. **Free session = half assessment, half sales pitch.** Show one easy win, then: "this is how I work — do you like that?"
@@ -119,6 +150,8 @@ Other probes: "How much do you pay today to deal with this?" · "What did you tr
 ---
 
 ## 6. Demo → Sell → Build (when you can't ship yet)
+
+**Skip this when the problem is already known and the build is small:** if the founder and peers live the problem and the slice is a few days of reversible work, build it and put it in their hands; the working thing is a better demo than a mock. Use demo-first when the build is expensive, hardware, regulated or risky.
 
 Make a demo (mock, video, clickable prototype, fake door) → try to **sell** it (get a commitment, ideally money) → only then **build**. Most sales don't need a working product, just a good demo. "If someone won't buy your demo, they definitely won't buy your product." The objection "we're different" is always wrong. Where an AI-built MVP is cheaper than a demo, build the MVP in hours and go straight to 10 users.
 
@@ -137,6 +170,22 @@ Forget growth hacks; there's one engine:
 The happy-customer moment is "the only causal step that matters." Optimize it before acquisition. Then: Four Rs — retain, review, refer, resell. Customer-success tactics: time messages around high-posting moments; reduce friction to invite; incentivize.
 
 Brand angle: peers trust peers more than marketing. Invite customers to co-author; spotlight real moments; scarcity and identity build demand; patience compounds.
+
+---
+
+## 7b. Brand recognition after the first 10 (a cadence, not a campaign)
+
+Provenance: a creator list ("ways to make your brand recognizable"), directional. **Order matters:** this comes *after* you have paying customers and one channel that works; it doesn't replace §2-§3. Pre-PMF a brand is mostly your behavior (`dilemmas.md` #27).
+
+1. **Review on a schedule.** Quarterly: which goals did I hit or miss, what are the 1-3 goals for the next quarter? Monthly: a 15-minute written reflection (what worked, what didn't, what I'll change) and next month's goals. One page, dated.
+2. **Experiment on purpose.** New hook, new structure, new format, one variable at a time, same offer, at least ~5 variations before judging (no verdicts from tiny samples). Log every test in one sheet.
+3. **Check the numbers before you scale.** Before putting more money behind an ad or post, know cost per customer against what a customer is worth (`monetization.md`). Double down on what works; kill what drains budget. **Pre-commit the kill threshold before you see results.** Ads are for learning messaging first (§3 Core Four), not a substitute for the happy-customer loop.
+4. **Own the follow-up: email and SMS.** They convert people who are *already interested*; social rents attention, a list owns it (`ai-era.md` moat: distribution). Rules: explicit opt-in, honest sender, one-click unsubscribe / STOP, frequency caps. Email and SMS consent rules differ by region (CAN-SPAM, GDPR/ePrivacy, telephone-marketing and carrier rules for SMS); not legal advice, check yours. Start by hand: a personal email to your last 20 buyers.
+5. **Sell the story, not the spec.** People buy into who they become, not the fabric. A story = who it's for, what it's against, proof. Test: ask 10 customers to retell it in one sentence; if it doesn't match your one-liner, it isn't landing (`dilemmas.md` #27). Seats: Neumeier, Reilly, Jobs.
+6. **One thing at a time.** One channel, one audience, one experiment until it clearly works or clearly doesn't, then add. Multitasking is the quiet reason everything is mediocre (laws 5 and 10; `plan-check.md` §5).
+7. **Study one great in your category.** Keep a swipe file of ~5 hooks or brands you admire with one line on *why each works*; borrow the pattern, never the content. Following marketers instead of talking to customers is the anti-pattern.
+
+**If asked "how do I get my brand known?":** answer with one channel, one story sentence, one experiment this week, and a date for the first monthly review.
 
 ---
 
